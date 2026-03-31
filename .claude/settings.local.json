@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:onlinedocs.microchip.com)",
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:www.ftdichip.com)",
+      "WebFetch(domain:ww1.microchip.com)",
+      "WebFetch(domain:www.microchip.com)",
+      "WebFetch(domain:developerhelp.microchip.com)",
+      "WebFetch(domain:www.xjtag.com)",
+      "WebFetch(domain:www.latticesemi.com)",
+      "WebFetch(domain:openocd.org)",
+      "WebFetch(domain:ftdichip.com)",
+      "WebFetch(domain:en.wikipedia.org)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:api.github.com)",
+      "WebFetch(domain:www.intel.com)",
+      "WebFetch(domain:hackaday.io)",
+      "WebFetch(domain:www.analog.com)",
+      "WebFetch(domain:microchipdeveloper.com)",
+      "WebFetch(domain:developer.arm.com)",
+      "WebFetch(domain:www.allaboutcircuits.com)",
+      "WebFetch(domain:www.fpga4fun.com)",
+      "WebFetch(domain:xilinx.github.io)",
+      "WebFetch(domain:www.ti.com)",
+      "WebFetch(domain:hackaday.com)",
+      "WebFetch(domain:forum.microchip.com)",
+      "WebFetch(domain:www.youtube.com)",
+      "WebFetch(domain:dangerousprototypes.com)",
+      "WebFetch(domain:www.nxp.com)",
+      "Bash(gh repo:*)",
+      "Bash(gh search:*)"
+    ]
+  }
+}

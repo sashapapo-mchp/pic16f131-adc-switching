@@ -1,0 +1,84 @@
+{
+    "version": "1.9",
+    "configurations": [
+        {
+            "name": "default",
+            "id": "",
+            "device": "PIC16F13145",
+            "imagePath": "./out/pic16f13145-adc-switch-test/default.elf",
+            "toolProperties": "default-tool-base",
+            "tool": "PKOB nano",
+            "packs": [
+                {
+                    "name": "PIC16F1xxxx_DFP",
+                    "version": "1.30.450",
+                    "vendor": "Microchip"
+                }
+            ],
+            "fileSet": "default",
+            "toolchain": "default-XC8"
+        }
+    ],
+    "propertyGroups": [
+        {
+            "name": "default-XC8",
+            "type": "toolchain",
+            "provider": "microchip.toolchains:xc8@3.00",
+            "properties": {
+                "compiler.isolate-each-function": true,
+                "compiler.optimization-level": "-O1",
+                "compiler.place-data-into-section": true,
+                "linker.heap-size": "0",
+                "linker.remove-unused-sections": true,
+                "compiler++.isolate-each-function": true,
+                "compiler++.optimization-level": "-O1"
+            }
+        },
+        {
+            "name": "default-tool-base",
+            "type": "tool",
+            "properties": {}
+        }
+    ],
+    "fileSets": [
+        {
+            "name": "default",
+            "files": [
+                {
+                    "include": "**/*",
+                    "exclude": "**/(_build|out|cmake|.vscode)/**/*"
+                },
+                "My_MCC_Config/mcc/mcc_generated_files/system/src/clock.c",
+                "My_MCC_Config/mcc/mcc_generated_files/system/clock.h",
+                "My_MCC_Config/mcc/mcc_generated_files/system/interrupt.h",
+                "My_MCC_Config/mcc/mcc_generated_files/system/src/interrupt.c",
+                "My_MCC_Config/mcc/mcc_generated_files/system/config_bits.h",
+                "My_MCC_Config/mcc/mcc_generated_files/system/src/config_bits.c",
+                "My_MCC_Config/mcc/mcc_generated_files/system/src/system.c",
+                "My_MCC_Config/mcc/mcc_generated_files/system/system.h",
+                "My_MCC_Config/mcc/main.c",
+                "My_MCC_Config/mcc/mcc_generated_files/system/pins.h",
+                "My_MCC_Config/mcc/mcc_generated_files/system/src/pins.c",
+                "My_MCC_Config/mcc/mcc_generated_files/adc/adc_types.h",
+                "My_MCC_Config/mcc/mcc_generated_files/adc/src/adc.c",
+                "My_MCC_Config/mcc/mcc_generated_files/adc/adc.h",
+                "My_MCC_Config/mcc/mcc_generated_files/timer/src/tmr0.c",
+                "My_MCC_Config/mcc/mcc_generated_files/timer/timer_interface.h",
+                "My_MCC_Config/mcc/mcc_generated_files/timer/tmr0.h",
+                "My_MCC_Config/mcc/mcc_generated_files/uart/eusart1.h",
+                "My_MCC_Config/mcc/mcc_generated_files/uart/src/eusart1.c",
+                "My_MCC_Config/mcc/mcc_generated_files/uart/uart_types.h",
+                "My_MCC_Config/mcc/mcc_generated_files/uart/uart_drv_interface.h",
+                "My_MCC_Config/mcc/mcc_generated_files/i2c_client/i2c_client_interface.h",
+                "My_MCC_Config/mcc/mcc_generated_files/i2c_client/src/mssp1.c",
+                "My_MCC_Config/mcc/mcc_generated_files/i2c_client/i2c_client_types.h",
+                "My_MCC_Config/mcc/mcc_generated_files/i2c_client/mssp1.h",
+                "My_MCC_Config/mcc/mcc_generated_files/clb/src/clb1.c",
+                "My_MCC_Config/mcc/mcc_generated_files/clb/src/clbBitstream.S",
+                "My_MCC_Config/mcc/mcc_generated_files/clb/clb1.h",
+                "My_MCC_Config/mcc/mcc_generated_files/crc/src/crc.c",
+                "My_MCC_Config/mcc/mcc_generated_files/crc/crc.h"
+            ]
+        }
+    ]
+}
